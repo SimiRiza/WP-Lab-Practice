@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Destructured object elements</h1>
+    <h3 id="name"></h3>
+    <h3 id="rno"></h3>
+    <h3 id="sec"></h3>
+    <h3 id="cgpa"></h3>
+</body>
+<script>
+    const array = ["simi","wp","os",2, "4cs1", 9.73,"gardening"];
+    const [name, , ,rollno, section, cgpa] = array;
+    const n = document.getElementById('name')
+    const rno = document.getElementById('rno')
+    const sec = document.getElementById('sec')
+    const c = document.getElementById('cgpa')
+    n.innerHTML = `Name: ${name}`;
+    rno.innerHTML = `Roll number: ${rollno}`;
+    sec.innerHTML = `Section: ${section}`;
+    c.innerHTML = `CGPA: ${cgpa}`;
+</script>
+</html>

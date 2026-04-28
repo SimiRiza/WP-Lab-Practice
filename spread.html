@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>spread operator</h1>
+    <h3 id="obj1"></h3>
+    <h3 id="obj2"></h3>
+    <h3 id="arr1"></h3>
+    <h3 id="arr2"></h3>
+    <script>
+        const obj1 ={key:"val1",
+        key2:"val2",
+        key3:"val3"};
+        console.log(obj1);
+        document.getElementById("obj1").innerHTML = JSON.stringify(obj1);
+        const obj2 ={...obj1,
+        key4:"val4"};
+        console.log(obj2);
+        document.getElementById("obj2").innerHTML = JSON.stringify(obj2);
+
+        const arr1 = ["val1","val2","val3"];
+        console.log(arr1);
+        document.getElementById("arr1").innerHTML = JSON.stringify(arr1);
+        const arr2 = [...arr1,"val4"];
+        console.log(arr2);
+        document.getElementById("arr2").innerHTML = JSON.stringify(arr2);
+    </script>
+</body>
+</html>

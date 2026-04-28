@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="alert" onclick="showalert()">show alert</button>
+    <button id="confirm" onclick="showconfirm()">show confirm</button>
+    <button id="prompt" onclick="showprompt()">show prompt</button><br><br>
+    <h3 id="con-result"></h3><br><br>
+    <h3 id="promp-result"></h3>
+    <script>
+        const showalert = () => {
+            alert("this is alert msg");
+        };
+        function showconfirm(){
+           let iscontinue =  confirm("do u want to continue");
+           let confirmres = document.getElementById('con-result');
+           confirmres.innerHTML = iscontinue ? "user wants to continue":"user doesnt want to continue";
+        }
+        const showprompt = () =>{
+         let promsg =  prompt("type something");
+           let promptMsg = document.getElementById('promp-result');
+           promptMsg.innerHTML = promsg ? `user typed ${promsg}`:"user didnt type anything";
+        }
+    </script>
+</body>
+</html>

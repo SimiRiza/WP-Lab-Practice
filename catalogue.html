@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(to right,rgb(195, 53, 77),white);
+        }
+        .box{
+            width:1000px;
+            height: 800px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            background-color: blanchedalmond;
+            color: black;
+            padding: 20px;
+        }
+        button{
+            background-color: rgb(244, 172, 184);
+            border: none;
+            color: black;
+            font-size: 15px;
+            cursor: pointer;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+     <table border="1">
+        <tr>
+            <th>logo</th>
+        <th colspan="4">Website name</th>
+        </tr>
+        <tr>
+        <th>Home</th>
+        <th>login</th>
+        <th>register</th>
+        <th>catalogue</th>
+        <th>cart</th>
+        </tr>
+        
+            <tr>
+            <td>CSE</td>
+            <td><img src="book1.jpg" alt="book1" width="80" height="100"></td>
+            <td align="left"><pre>Book:....
+Author:.... 
+publications:....
+            </pre></td>
+            <td>50$</td>
+            <td><button>add to cart</button></td>
+        </tr>
+        <tr>
+            <td>CSE</td>
+            <td><img src="book2.jfif" alt="book2" width="80" height="100"></td>
+            <td align="left"><pre>Book:....
+Author:.... 
+publications:....
+            </pre></td>
+            <td>50$</td>
+            <td><button>add to cart</button></td>
+        </tr>
+
+    </table>
+    </div>
+</body>
+</html>

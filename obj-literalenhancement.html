@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Destructured object elements</h1>
+    <h3 id="name"></h3>
+    <h3 id="rno"></h3>
+    <h3 id="sec"></h3>
+    <h3 id="cgpa"></h3>
+</body>
+<script>
+    const name = "simi";
+    const rollno = 2;
+    const section = "4cs1";
+    const cgpa = 9.73;
+    const obj = {
+        name,
+        rollno,
+        section,
+        cgpa
+    }
+    const n = document.getElementById('name')
+    const rno = document.getElementById('rno')
+    const sec = document.getElementById('sec')
+    const c = document.getElementById('cgpa')
+    n.innerHTML = `Name: ${obj.name}`;
+    rno.innerHTML = `Roll number: ${obj.rollno}`;
+    sec.innerHTML = `Section: ${obj.section}`;
+    c.innerHTML = `CGPA: ${obj.cgpa}`;
+</script>
+</html>

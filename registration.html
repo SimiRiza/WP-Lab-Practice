@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+     <link rel="stylesheet" href="registration.css">
+</head>
+
+<body>
+
+<h2 align="center">Registration Form</h2>
+
+<form onsubmit="return validate()">
+    Nameid
+    <input type="text" id="name" required>
+    <div id="n-err"></div>
+    Password:
+    <input type="password" id="password" required>
+    <div id="p-err"></div>
+    Email:
+    <input type="email" id="email" required>
+    <div id="e-err"></div>
+    Phone:
+    <input type="tel" id="phone" required>
+    <div id="t-err"></div>
+    <br><br>
+
+    <input type="submit" value="Submit" >
+    <input type="reset" value="Reset">
+</form>
+ <script src="registration.js"></script>
+</body>
+</html>

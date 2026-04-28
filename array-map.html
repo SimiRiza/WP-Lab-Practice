@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="output1"></h1>
+    <h1 id="output2"></h1>
+    <script>
+        const arr = [1,2,3,4,5];
+        const obj = {
+            name: "simi",
+            rollno: 2,
+            section: "4cs1",
+            cgpa: 9.73
+        }
+        document.getElementById("output1").innerHTML = 
+        arr.map((val,index)=>{
+            return val;
+        }).join("<br/>");
+        document.getElementById("output2").innerHTML = 
+        obj.map((key,val)=>{
+            return (key,val);
+        }).join("<br/>");
+        
+    </script>
+</body>
+</html>
